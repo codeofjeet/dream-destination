@@ -1,0 +1,434 @@
+.header {
+  width: 100%;
+  position: relative;
+  z-index: 1000;
+  background: var(--white);
+}
+
+
+/* =================================
+   TOP BAR
+================================= */
+
+.topBar {
+  background: var(--dark);
+  color: var(--white);
+}
+
+.topInner {
+  width: min(100% - 40px, var(--container));
+  min-height: 42px;
+
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topLeft {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  font-size: 13px;
+}
+
+.topLeft a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topLeft svg {
+  color: var(--secondary);
+}
+
+.timing {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+
+/* WhatsApp */
+
+.whatsapp {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.whatsapp svg {
+  color: #25d366;
+  font-size: 18px;
+}
+
+.whatsapp:hover {
+  color: var(--secondary);
+}
+
+
+/* =================================
+   MAIN NAVBAR
+================================= */
+
+.navbar {
+  background: rgba(255, 255, 255, 0.98);
+
+  border-bottom: 1px solid var(--border);
+}
+
+.navInner {
+  width: min(100% - 40px, var(--container));
+
+  min-height: 82px;
+
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* =================================
+   LOGO
+================================= */
+
+.logo {
+  display: flex;
+  flex-direction: column;
+
+  line-height: 1;
+}
+
+.logoMain {
+  font-family: "Playfair Display", serif;
+
+  font-size: 25px;
+  font-weight: 700;
+
+  color: var(--primary);
+
+  letter-spacing: 1px;
+}
+
+.logoSub {
+  margin-top: 5px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 4px;
+
+  color: var(--secondary);
+}
+
+.logo small {
+  margin-top: 5px;
+
+  font-size: 7px;
+
+  letter-spacing: 1.5px;
+
+  color: var(--muted);
+}
+
+
+/* =================================
+   DESKTOP NAV
+================================= */
+
+.desktopNav {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.desktopNav > a,
+.dropdownButton {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 30px 0;
+
+  background: transparent;
+  border: none;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: var(--dark);
+
+  transition: 0.3s ease;
+}
+
+.desktopNav > a:hover,
+.dropdownButton:hover {
+  color: var(--primary);
+}
+
+
+/* Active menu */
+
+.desktopNav .active {
+  color: var(--primary);
+}
+
+.desktopNav .active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+  bottom: 20px;
+
+  height: 2px;
+
+  background: var(--secondary);
+
+  border-radius: 10px;
+}
+
+
+/* =================================
+   DROPDOWN
+================================= */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdownButton {
+  cursor: pointer;
+}
+
+.dropdownButton svg {
+  font-size: 10px;
+}
+
+
+/* Dropdown menu */
+
+.dropdownMenu {
+  position: absolute;
+
+  top: 75px;
+  left: -20px;
+
+  width: 200px;
+
+  padding: 10px 0;
+
+  background: var(--white);
+
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+
+  box-shadow: var(--shadow-md);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transform: translateY(10px);
+
+  transition: 0.3s ease;
+}
+
+.dropdown:hover .dropdownMenu {
+  opacity: 1;
+  visibility: visible;
+
+  transform: translateY(0);
+}
+
+.dropdownMenu a {
+  display: block;
+
+  padding: 12px 20px;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  color: var(--text);
+
+  transition: 0.3s ease;
+}
+
+.dropdownMenu a:hover {
+  background: var(--light);
+  color: var(--primary);
+}
+
+
+/* =================================
+   BOOK BUTTON
+================================= */
+
+.bookButton {
+  padding: 13px 21px !important;
+
+  background: var(--primary);
+
+  color: var(--white) !important;
+
+  border-radius: 30px;
+
+  transition: 0.3s ease;
+}
+
+.bookButton:hover {
+  background: var(--secondary);
+
+  color: var(--dark) !important;
+}
+
+.bookButton::after {
+  display: none;
+}
+
+
+/* =================================
+   MOBILE BUTTON
+================================= */
+
+.mobileButton {
+  display: none;
+
+  padding: 5px;
+
+  border: none;
+  background: transparent;
+
+  color: var(--dark);
+
+  font-size: 25px;
+}
+
+
+/* =================================
+   MOBILE NAV
+================================= */
+
+.mobileNav {
+  display: none;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 1050px) {
+
+  .desktopNav {
+    gap: 17px;
+  }
+
+  .desktopNav > a,
+  .dropdownButton {
+    font-size: 13px;
+  }
+
+}
+
+
+@media (max-width: 900px) {
+
+  .desktopNav {
+    display: none;
+  }
+
+  .mobileButton {
+    display: block;
+  }
+
+  .mobileNav {
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 10px 20px 25px;
+
+    background: var(--white);
+
+    border-top: 1px solid var(--border);
+
+    box-shadow: var(--shadow-md);
+  }
+
+  .mobileNav a {
+    padding: 14px 5px;
+
+    border-bottom: 1px solid var(--border);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: var(--dark);
+  }
+
+  .mobileNav a:hover {
+    color: var(--primary);
+  }
+
+  .mobileBookButton {
+    margin-top: 15px;
+
+    text-align: center;
+
+    background: var(--primary);
+
+    color: var(--white) !important;
+
+    border: none !important;
+
+    border-radius: 30px;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .topInner {
+    min-height: 38px;
+  }
+
+  .topLeft {
+    font-size: 12px;
+  }
+
+  .timing {
+    display: none;
+  }
+
+  .whatsapp {
+    font-size: 12px;
+  }
+
+  .navInner {
+    min-height: 70px;
+  }
+
+  .logoMain {
+    font-size: 21px;
+  }
+
+  .logoSub {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+
+  .logo small {
+    font-size: 6px;
+  }
+
+}

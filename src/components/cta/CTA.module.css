@@ -1,0 +1,245 @@
+.cta {
+  position: relative;
+
+  min-height: 500px;
+
+  display: flex;
+
+  align-items: center;
+
+  background-image: url("/images/cta/travel-cta1.jpg");
+
+  background-position: center;
+
+  background-size: cover;
+
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+
+
+/* =================================
+   OVERLAY
+================================= */
+
+.overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 42, 48, 0.9),
+      rgba(8, 42, 48, 0.65)
+    );
+}
+
+
+/* =================================
+   CONTAINER
+================================= */
+
+.container {
+  position: relative;
+
+  z-index: 2;
+
+  width: min(100% - 40px, var(--container));
+
+  margin-inline: auto;
+}
+
+
+/* =================================
+   CONTENT
+================================= */
+
+.content {
+  max-width: 700px;
+}
+
+.eyebrow {
+  display: inline-block;
+
+  margin-bottom: 15px;
+
+  color: var(--secondary);
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.content h2 {
+  margin-bottom: 20px;
+
+  color: var(--white);
+
+  font-size: clamp(42px, 5vw, 60px);
+
+  font-weight: 600;
+}
+
+.content h2 span {
+  display: block;
+
+  color: var(--secondary);
+}
+
+.content p {
+  max-width: 620px;
+
+  margin-bottom: 32px;
+
+  color: rgba(255, 255, 255, 0.82);
+
+  font-size: 16px;
+
+  line-height: 1.8;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.buttons {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+
+/* Primary */
+
+.primaryButton {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 52px;
+
+  padding: 0 25px;
+
+  border-radius: 30px;
+
+  background: var(--secondary);
+
+  color: var(--dark);
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  transition: 0.3s ease;
+}
+
+.primaryButton:hover {
+  background: var(--white);
+
+  transform: translateY(-3px);
+
+  box-shadow: var(--shadow-md);
+}
+
+.primaryButton svg {
+  transition: transform 0.3s ease;
+}
+
+.primaryButton:hover svg {
+  transform: translateX(4px);
+}
+
+
+/* Phone */
+
+.phoneButton {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  min-height: 52px;
+
+  padding: 0 22px;
+
+  border: 1px solid rgba(255, 255, 255, 0.5);
+
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  color: var(--white);
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  backdrop-filter: blur(5px);
+
+  transition: 0.3s ease;
+}
+
+.phoneButton svg {
+  color: var(--secondary);
+}
+
+.phoneButton:hover {
+  background: var(--white);
+
+  color: var(--dark);
+
+  transform: translateY(-3px);
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+  .cta {
+    min-height: 560px;
+  }
+
+  .container {
+    width: min(100% - 30px, var(--container));
+  }
+
+  .content {
+    text-align: center;
+  }
+
+  .content h2 {
+    font-size: 40px;
+  }
+
+  .content p {
+    font-size: 14px;
+
+    margin-inline: auto;
+  }
+
+  .buttons {
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .primaryButton,
+  .phoneButton {
+    width: 100%;
+  }
+
+}
