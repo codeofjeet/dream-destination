@@ -1,4 +1,5 @@
 import { useState } from "react";
+
 import {
   FaPhoneAlt,
   FaBars,
@@ -13,7 +14,7 @@ const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className={styles.header}>
+    <>
       {/* ================= TOP BAR ================= */}
 
       <div className={styles.topBar}>
@@ -39,7 +40,7 @@ const Header = () => {
         </div>
       </div>
 
-      {/* ================= MAIN NAVBAR ================= */}
+      {/* ================= STICKY NAVBAR ================= */}
 
       <div className={styles.navbar}>
         <div className={styles.navInner}>
@@ -53,7 +54,7 @@ const Header = () => {
             <small>COMPLETE TRAVEL PLANNER</small>
           </a>
 
-          {/* DESKTOP NAVIGATION */}
+          {/* ================= DESKTOP NAVIGATION ================= */}
 
           <nav className={styles.desktopNav}>
             <a href="/" className={styles.active}>
@@ -65,7 +66,7 @@ const Header = () => {
             {/* DESTINATIONS */}
 
             <div className={styles.dropdown}>
-              <button className={styles.dropdownButton}>
+              <button type="button" className={styles.dropdownButton}>
                 Destinations
                 <FaChevronDown />
               </button>
@@ -88,13 +89,14 @@ const Header = () => {
             </a>
           </nav>
 
-          {/* MOBILE MENU BUTTON */}
+          {/* ================= MOBILE BUTTON ================= */}
 
           <button
             type="button"
             className={styles.mobileButton}
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle navigation"
+            aria-expanded={menuOpen}
           >
             {menuOpen ? <FaTimes /> : <FaBars />}
           </button>
@@ -138,7 +140,7 @@ const Header = () => {
           </nav>
         )}
       </div>
-    </header>
+    </>
   );
 };
 
