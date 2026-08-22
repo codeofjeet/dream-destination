@@ -1,0 +1,344 @@
+.hero {
+  position: relative;
+
+  min-height: 480px;
+
+  display: flex;
+
+  align-items: center;
+
+  background-image:
+    url("/images/destinations/domestic-hero.jpg");
+
+  background-position: center;
+
+  background-size: cover;
+
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 42, 48, 0.9),
+      rgba(8, 42, 48, 0.55),
+      rgba(8, 42, 48, 0.15)
+    );
+}
+
+.container {
+  position: relative;
+
+  z-index: 2;
+
+  width: min(100% - 40px, var(--container));
+
+  margin-inline: auto;
+}
+
+.heroContent {
+  max-width: 650px;
+}
+
+.eyebrow,
+.sectionLabel {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin-bottom: 15px;
+
+  color: var(--secondary);
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.heroContent h1 {
+  margin-bottom: 18px;
+
+  color: var(--white);
+
+  font-size: clamp(48px, 6vw, 70px);
+
+  line-height: 1.05;
+}
+
+.heroContent h1 span {
+  display: block;
+
+  color: var(--secondary);
+}
+
+.heroContent p {
+  max-width: 580px;
+
+  color: rgba(255, 255, 255, 0.82);
+
+  font-size: 18px;
+
+  line-height: 1.8;
+}
+
+
+/* ===============================
+   DESTINATIONS
+================================ */
+
+.destinations {
+  padding: 110px 0;
+
+  background: var(--light);
+
+  overflow: hidden;
+}
+
+.header {
+  max-width: 700px;
+
+  margin: 0 auto 55px;
+
+  text-align: center;
+}
+
+.sectionLabel {
+  color: var(--primary);
+}
+
+.header h2 {
+  margin-bottom: 18px;
+
+  color: var(--dark);
+
+  font-size: clamp(38px, 5vw, 54px);
+}
+
+.header h2 span {
+  display: block;
+
+  color: var(--secondary);
+}
+
+.header p {
+  color: var(--muted);
+
+  font-size: 16px;
+
+  line-height: 1.8;
+}
+
+
+/* ===============================
+   GRID
+================================ */
+
+.grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.card {
+  overflow: hidden;
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius-lg);
+
+  background: var(--white);
+
+  box-shadow: var(--shadow-sm);
+
+  transition: 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+
+  box-shadow: var(--shadow-md);
+}
+
+.imageWrapper {
+  height: 260px;
+
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.card:hover .imageWrapper img {
+  transform: scale(1.06);
+}
+
+.cardContent {
+  padding: 25px;
+}
+
+.location {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  margin-bottom: 7px;
+
+  color: var(--primary);
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+}
+
+.location svg {
+  font-size: 12px;
+}
+
+.cardContent h3 {
+  margin-bottom: 9px;
+
+  color: var(--dark);
+
+  font-family: "DM Sans", sans-serif;
+
+  font-size: 21px;
+
+  font-weight: 700;
+}
+
+.cardContent p {
+  min-height: 70px;
+
+  margin-bottom: 18px;
+
+  color: var(--muted);
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+.link {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: var(--primary);
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+.link svg {
+  font-size: 11px;
+
+  transition: 0.3s ease;
+}
+
+.link:hover {
+  color: var(--secondary);
+}
+
+.link:hover svg {
+  transform: translateX(4px);
+}
+
+
+/* ===============================
+   TABLET
+================================ */
+
+@media (max-width: 950px) {
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+  .hero {
+    min-height: 430px;
+  }
+
+  .container {
+    width: calc(100% - 30px);
+
+    max-width: 100%;
+  }
+
+  .heroContent {
+    text-align: center;
+  }
+
+  .eyebrow {
+    justify-content: center;
+  }
+
+  .heroContent h1 {
+    font-size: 45px;
+  }
+
+  .heroContent p {
+    font-size: 14px;
+  }
+
+  .destinations {
+    padding: 75px 0;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .header h2 {
+    font-size: 39px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .imageWrapper {
+    height: 240px;
+  }
+
+  .cardContent p {
+    min-height: auto;
+  }
+
+}

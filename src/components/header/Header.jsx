@@ -12,6 +12,7 @@ import styles from "./Header.module.css";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [destinationOpen, setDestinationOpen] = useState(false);
 
   return (
     <>
@@ -72,6 +73,8 @@ const Header = () => {
               </button>
 
               <div className={styles.dropdownMenu}>
+                <a href="/destinations">All Destinations</a>
+
                 <a href="/destinations/domestic">Domestic</a>
 
                 <a href="/destinations/international">International</a>
@@ -79,7 +82,6 @@ const Header = () => {
             </div>
 
             <a href="/services">Services</a>
-
             <a href="/packages">Packages</a>
 
             <a href="/contact">Contact</a>
@@ -94,7 +96,10 @@ const Header = () => {
           <button
             type="button"
             className={styles.mobileButton}
-            onClick={() => setMenuOpen(!menuOpen)}
+            onClick={() => {
+              setMenuOpen(!menuOpen);
+              setDestinationOpen(false);
+            }}
             aria-label="Toggle navigation"
             aria-expanded={menuOpen}
           >
@@ -114,9 +119,54 @@ const Header = () => {
               About Us
             </a>
 
-            <a href="/destinations" onClick={() => setMenuOpen(false)}>
-              Destinations
-            </a>
+            <div className={styles.mobileDropdown}>
+              <button
+                type="button"
+                className={styles.mobileDropdownButton}
+                onClick={() => setDestinationOpen(!destinationOpen)}
+                aria-expanded={destinationOpen}
+              >
+                <span>Destinations</span>
+
+                <FaChevronDown
+                  className={destinationOpen ? styles.chevronOpen : ""}
+                />
+              </button>
+
+              {destinationOpen && (
+                <div className={styles.mobileSubmenu}>
+                  <a
+                    href="/destinations"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setDestinationOpen(false);
+                    }}
+                  >
+                    All Destinations
+                  </a>
+
+                  <a
+                    href="/destinations/domestic"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setDestinationOpen(false);
+                    }}
+                  >
+                    Domestic
+                  </a>
+
+                  <a
+                    href="/destinations/international"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setDestinationOpen(false);
+                    }}
+                  >
+                    International
+                  </a>
+                </div>
+              )}
+            </div>
 
             <a href="/services" onClick={() => setMenuOpen(false)}>
               Services

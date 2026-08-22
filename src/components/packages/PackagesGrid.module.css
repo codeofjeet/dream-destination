@@ -1,0 +1,349 @@
+.packages {
+  padding: 110px 0;
+
+  background: var(--light);
+
+  overflow: hidden;
+}
+
+.container {
+  width: min(100% - 40px, var(--container));
+
+  margin-inline: auto;
+}
+
+
+/* ===============================
+   HEADER
+================================ */
+
+.header {
+  max-width: 720px;
+
+  margin: 0 auto 55px;
+
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+
+  margin-bottom: 14px;
+
+  color: var(--primary);
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.header h2 {
+  margin-bottom: 18px;
+
+  color: var(--dark);
+
+  font-size: clamp(38px, 5vw, 54px);
+
+  line-height: 1.15;
+}
+
+.header h2 span {
+  display: block;
+
+  color: var(--secondary);
+}
+
+.header p {
+  color: var(--muted);
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+
+/* ===============================
+   GRID
+================================ */
+
+.grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+
+/* ===============================
+   CARD
+================================ */
+
+.card {
+  overflow: hidden;
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius-lg);
+
+  background: var(--white);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+
+  box-shadow: var(--shadow-md);
+}
+
+
+/* ===============================
+   IMAGE
+================================ */
+
+.imageWrapper {
+  position: relative;
+
+  height: 245px;
+
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.card:hover .imageWrapper img {
+  transform: scale(1.06);
+}
+
+.type {
+  position: absolute;
+
+  top: 15px;
+  left: 15px;
+
+  padding: 6px 11px;
+
+  border-radius: 20px;
+
+  background: rgba(8, 42, 48, 0.88);
+
+  color: var(--white);
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.7px;
+
+  text-transform: uppercase;
+}
+
+
+/* ===============================
+   CONTENT
+================================ */
+
+.content {
+  padding: 25px;
+}
+
+.meta {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-bottom: 10px;
+}
+
+.meta span {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  color: var(--primary);
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+.meta svg {
+  font-size: 9px;
+}
+
+.content h3 {
+  margin-bottom: 10px;
+
+  color: var(--dark);
+
+  font-family: "DM Sans", sans-serif;
+
+  font-size: 20px;
+
+  font-weight: 700;
+}
+
+.content p {
+  min-height: 66px;
+
+  margin-bottom: 18px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+
+/* ===============================
+   HIGHLIGHTS
+================================ */
+
+.highlights {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 7px;
+
+  margin-bottom: 20px;
+}
+
+.highlights span {
+  padding: 5px 9px;
+
+  border-radius: 15px;
+
+  background: var(--light);
+
+  color: var(--muted);
+
+  font-size: 9px;
+
+  font-weight: 600;
+}
+
+
+/* ===============================
+   BUTTON
+================================ */
+
+.button {
+  width: 100%;
+
+  min-height: 44px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border-radius: 23px;
+
+  background: var(--primary);
+
+  color: var(--white);
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  transition: 0.3s ease;
+}
+
+.button:hover {
+  background: var(--secondary);
+
+  color: var(--dark);
+}
+
+.button svg {
+  font-size: 9px;
+
+  transition: transform 0.3s ease;
+}
+
+.button:hover svg {
+  transform: translateX(4px);
+}
+
+
+/* ===============================
+   TABLET
+================================ */
+
+@media (max-width: 1000px) {
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+  .packages {
+    padding: 75px 0;
+  }
+
+  .container {
+    width: calc(100% - 30px);
+
+    max-width: 100%;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .header h2 {
+    font-size: 39px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .imageWrapper {
+    height: 235px;
+  }
+
+  .content {
+    padding: 22px;
+  }
+
+  .content p {
+    min-height: auto;
+  }
+
+}
