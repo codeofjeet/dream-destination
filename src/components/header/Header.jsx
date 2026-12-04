@@ -23,14 +23,14 @@ const Header = () => {
           <div className={styles.topLeft}>
             <a href="tel:+919214003131">
               <FaPhoneAlt />
-              <span>+91-9214003131</span>
+              <span>+91-1234567890</span>
             </a>
 
             <span className={styles.timing}>Mon - Sat: 6:00 AM - 6:00 PM</span>
           </div>
 
           <a
-            href="https://wa.me/919214003131"
+            href="https://wa.me/1234567890"
             target="_blank"
             rel="noreferrer"
             className={styles.whatsapp}

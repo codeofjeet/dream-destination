@@ -22,14 +22,14 @@ const ContactHero = () => {
           </p>
 
           <div className={styles.quickInfo}>
-            <a href="tel:+919214003131">
+            <a href="tel:+911234567890">
               <FaPhoneAlt />
-              +91-9214003131
+              +91-1234567890
             </a>
 
             <span>
               <FaMapMarkerAlt />
-              Ajmer, Rajasthan
+              Jaipur, Rajasthan
             </span>
           </div>
         </div>

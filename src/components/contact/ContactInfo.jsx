@@ -36,15 +36,15 @@ const ContactInfo = () => {
             <h3>Visit Our Office</h3>
 
             <p>
-              Office No 16, Krishna Complex,
+              Gandhipath West,
               <br />
-              Pancholi Chauraha, Pushkar Road,
+              Vaishali Nagar,
               <br />
-              Ajmer, Rajasthan – 305001
+              Jaipur, Rajasthan – 302021
             </p>
 
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Office+No+16+Krishna+Complex+Pancholi+Chauraha+Pushkar+Road+Ajmer+Rajasthan+305001"
+              href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.888681773684!2d75.7175012745044!3d26.907027760336973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db4a96664071d%3A0x16ef0f937783b66c!2sGandhi%20Path%20W%2C%20Bankers%20Colony%2C%20Lalarpura%2C%20Jaipur%20Nagar%20Nigam%20Area%2C%20Jaipur%2C%20Rajasthan%20302034!5e0!3m2!1sen!2sin!4v1796397610176!5m2!1sen!2sin"
               target="_blank"
               rel="noreferrer"
             >
@@ -65,7 +65,7 @@ const ContactInfo = () => {
               Speak with us about your travel plans, bookings and requirements.
             </p>
 
-            <a href="tel:+919214003131">+91-9214003131</a>
+            <a href="tel:+911234567890">+91-1234567890</a>
           </div>
 
           {/* WHATSAPP */}
@@ -82,7 +82,7 @@ const ContactInfo = () => {
             </p>
 
             <a
-              href="https://wa.me/919214003131"
+              href="https://wa.me/911234567890"
               target="_blank"
               rel="noreferrer"
             >

@@ -45,22 +45,22 @@ const Footer = () => {
               {/* Contact */}
 
               <div className={styles.contactInfo}>
-                <a href="tel:+919414049999">
+                <a href="tel:+911234567890">
                   <FaPhoneAlt />
 
-                  <span>+91-9414049999</span>
+                  <span>+91-1234567890</span>
                 </a>
 
-                <a href="mailto:info@dreamdestinationtours.com">
+                <a href="mailto:info@nexora.com">
                   <FaEnvelope />
 
-                  <span>info@dreamdestinationtours.com</span>
+                  <span>info@nexora.com</span>
                 </a>
 
                 <div>
                   <FaMapMarkerAlt />
 
-                  <span>Ajmer, Rajasthan</span>
+                  <span>Jaipur, Rajasthan</span>
                 </div>
               </div>
             </div>
@@ -181,7 +181,7 @@ const Footer = () => {
 
             <div className={styles.actions}>
               <a
-                href="https://wa.me/919214003131"
+                href="https://wa.me/911234567890"
                 target="_blank"
                 rel="noreferrer"
                 className={styles.whatsapp}
