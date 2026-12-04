@@ -28,9 +28,9 @@ const CTA = () => {
               <FaArrowRight />
             </a>
 
-            <a href="tel:+919214003131" className={styles.phoneButton}>
+            <a href="tel:+911234567890" className={styles.phoneButton}>
               <FaPhoneAlt />
-              +91-9214003131
+              +91-1234567890
             </a>
           </div>
         </div>

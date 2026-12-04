@@ -214,8 +214,7 @@ const Footer = () => {
         <div className={styles.container}>
           <div className={styles.bottomInner}>
             <p>
-              © {new Date().getFullYear()} Dream Destination Tours. All Rights
-              Reserved.
+              © {new Date().getFullYear()} Nexora-Digital All Rights Reserved.
             </p>
 
             <div className={styles.legal}>
